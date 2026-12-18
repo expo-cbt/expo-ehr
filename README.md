@@ -2,9 +2,11 @@
 
 # ExpoEHR - Electronic Health Record
 
+**Job Title:** Health Information Systems & Informatics Engineer  (HISIE)
+
 **Specialization:** Healthcare Data Quality & Governance
 
-**Purpose:** Ensure patient and operational data is accurate, complete, secure, and compliant across health systems.
+**Summary:** Ensure patient and operational data is accurate, complete, secure, and compliant across health systems.
 
 **Responsibilities:**
 - Define and enforce data quality rules (completeness, accuracy, consistency, timeliness, uniqueness)
@@ -36,3 +38,51 @@
 - Duplicate patient record rate
 - Time to resolve data incidents
 - Policy compliance and audit pass rate
+
+## **HL7 x FHIR**
+
+Both are healthcare data standards that allow different healthcare software systems to exchange and understand medical information.
+
+**1. HL7 (Health Level Seven)**
+
+- A set of international standards for exchanging healthcare information between systems.
+- Connects hospital systems, laboratories, pharmacies, billing platforms, and electronic medical records.
+- Common versions include HL7 v2 and HL7 v3.
+- HL7 v2 commonly uses structured messages to transfer patient and clinical information.
+
+**2. FHIR (Fast Healthcare Interoperability Resources)**
+
+- A modern HL7 standard for exchanging healthcare data.
+- Uses REST APIs and formats such as JSON and XML.
+- Organizes healthcare information into resources such as:
+  - Patient
+  - Practitioner
+  - Observation
+  - Encounter
+  - Medication
+  - DiagnosticReport
+  - Condition
+
+### **Key Difference**
+
+| HL7                                           | FHIR                                             |
+| --------------------------------------------- | ------------------------------------------------ |
+| Broader family of healthcare standards.       | A specific modern HL7 standard.                  |
+| Often uses message-based communication.       | Primarily uses API-based communication.          |
+| HL7 v2 commonly uses pipe-delimited messages. | Uses JSON or XML resources.                      |
+| Widely used in existing hospital systems.     | Designed for modern healthcare interoperability. |
+
+### **Why They Matter for a Health Informatics Systems Engineer**
+
+You use HL7 and FHIR to:
+
+- Integrate hospital management systems.
+- Connect laboratories with hospitals.
+- Exchange patient records between healthcare providers.
+- Build interoperable EHR/EMR applications.
+- Develop healthcare APIs.
+- Enable secure healthcare data exchange.
+
+**Recommended learning priority:** HL7 v2 → FHIR → REST APIs → FHIR resource modelling → FHIR implementation and integration.
+
+Official documentation: [HL7 FHIR Documentation](https://hl7.org/fhir/?utm_source=chatgpt.com).
