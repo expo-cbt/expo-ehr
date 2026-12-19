@@ -2,13 +2,45 @@
 
 # ExpoEHR - Electronic Health Record
 
-**Job Title:** Health Information Systems & Informatics Engineer  (HISIE)
+![TypeScript](https://img.shields.io/badge/TypeScript-6.x-007ACC.svg)
+![React](https://img.shields.io/badge/React-19.x-61DAFB.svg)
+![Expo](https://img.shields.io/badge/Expo-57.x-1C1E24.svg)
+
+![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34)
+
+## Setup
+
+```sh
+git clone https://github.com/expo-cbt/expo-ehr.git
+cd expo-ehr
+```
+
+```sh
+pnpm install
+npx expo start
+# npx expo start -c --web
+```
+
+## Build
+
+#### EAS Development Build (Android)
+
+```sh
+eas build --profile development --platform android
+npx expo start --dev-client
+```
+
+## Documentation
+
+**Job Title:** Health Information Systems & Informatics Engineer (HISIE)
 
 **Specialization:** Healthcare Data Quality & Governance
 
 **Summary:** Ensure patient and operational data is accurate, complete, secure, and compliant across health systems.
 
 **Responsibilities:**
+
 - Define and enforce data quality rules (completeness, accuracy, consistency, timeliness, uniqueness)
 - Build and monitor data quality dashboards and automated validation checks
 - Maintain the data dictionary, catalog, and lineage documentation
@@ -21,6 +53,7 @@
 - Report quality metrics and risks to leadership
 
 **Requirements:**
+
 - Bachelor's degree in Health Informatics, Computer Science, Statistics, or related field
 - 3+ years in data quality, governance, or data engineering (healthcare preferred)
 - Strong SQL and Python; experience with dbt, Great Expectations, or similar tools
@@ -29,11 +62,13 @@
 - Understanding of data privacy and regulatory frameworks
 
 **Nice to have:**
+
 - DAMA-DMBOK or CDMP certification
 - Experience with DHIS2 or public-health reporting systems
 - Experience with BI tools (Power BI, Tableau, Metabase)
 
 **KPIs:**
+
 - Data quality score per domain
 - Duplicate patient record rate
 - Time to resolve data incidents
