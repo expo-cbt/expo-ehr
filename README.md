@@ -98,7 +98,7 @@ Both are healthcare data standards that allow different healthcare software syst
   - DiagnosticReport
   - Condition
 
-### **Key Difference**
+**Key Difference**
 
 | HL7                                           | FHIR                                             |
 | --------------------------------------------- | ------------------------------------------------ |
@@ -107,7 +107,7 @@ Both are healthcare data standards that allow different healthcare software syst
 | HL7 v2 commonly uses pipe-delimited messages. | Uses JSON or XML resources.                      |
 | Widely used in existing hospital systems.     | Designed for modern healthcare interoperability. |
 
-### **Why They Matter for a Health Informatics Systems Engineer**
+**Why They Matter for a Health Informatics Systems Engineer**
 
 You use HL7 and FHIR to:
 
@@ -121,3 +121,53 @@ You use HL7 and FHIR to:
 **Recommended learning priority:** HL7 v2 → FHIR → REST APIs → FHIR resource modelling → FHIR implementation and integration.
 
 Official documentation: [HL7 FHIR Documentation](https://hl7.org/fhir/?utm_source=chatgpt.com).
+
+## HIPAA
+
+**HIPAA** stands for the **Health Insurance Portability and Accountability Act of 1996**. It is a federal law that protects the privacy and security of individuals' health information.
+
+It primarily applies to healthcare providers, health plans, healthcare clearinghouses, and their business associates.
+
+**5 Key HIPAA Rules and Requirements**
+
+| Rule                         | What it covers                                                                                |
+| ---------------------------- | --------------------------------------------------------------------------------------------- |
+| **Privacy Rule**             | Protects patients' personal health information (PHI).                                         |
+| **Security Rule**            | Requires safeguards for electronic protected health information (ePHI).                       |
+| **Breach Notification Rule** | Requires notification following certain breaches of unsecured PHI.                            |
+| **Enforcement Rule**         | Establishes investigations, penalties, and enforcement procedures.                            |
+| **Omnibus Rule**             | Extends certain HIPAA obligations to business associates and strengthens privacy protections. |
+
+**What information does HIPAA protect?**
+
+Protected Health Information (PHI) includes:
+
+- Patient names and addresses.
+- Medical records and diagnoses.
+- Prescription and medication information.
+- Social Security numbers connected to health information.
+- Insurance and billing information.
+- Medical test results.
+
+**Examples of HIPAA violations**
+
+- An employee accessing a patient's medical records without authorization.
+- Sharing patient information with unauthorized individuals.
+- Discussing patient diagnoses in public areas.
+- Sending medical records to the wrong recipient.
+- Failing to properly secure electronic patient information.
+
+**HIPAA in education**
+
+HIPAA and FERPA can overlap, but they are not interchangeable.
+
+**Important distinction:**
+
+- **FERPA** generally governs education records maintained by schools.
+- **HIPAA** generally governs protected health information held by covered healthcare entities.
+
+For example, student health records maintained by a school are generally governed by FERPA, not HIPAA.
+
+**Official resource**
+
+[U.S. Department of Health and Human Services – HIPAA](https://www.hhs.gov/hipaa/index.html?utm_source=chatgpt.com)
